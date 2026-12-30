@@ -19,5 +19,5 @@ Ian Chang — Senior Embedded Linux Engineer / Technical Lead, 25 years embedded
 ## Disclaimer
 This is a general engineering reference only. It is not a substitute for your hardware documentation, datasheets, or safety procedures — always follow those for your specific board and lab setup.
 
-## Want the complete case studies & offline PDF?
-The paid pack covers Ch2 Kernel Panic localization, Ch3 DTS debugging, and Ch4 Network layered verification, with complete case studies and an offline PDF. Early access is US$9, with v1.x updates free; the formal release will be US$24 when expanded with real bring-up cases. Gumroad link coming soon.
+## Paid chapters in preparation
+Paid chapters are in preparation: Ch2 Kernel Panic localization, Ch3 DTS debugging, and Ch4 Network layered verification, with complete case studies and an offline PDF. US$9 early access planned, with v1.x updates free. Gumroad link coming soon.
