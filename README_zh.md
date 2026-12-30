@@ -19,5 +19,7 @@ Ian Chang — 資深 Embedded Linux 工程師／技術主管，25 年 Embedded L
 ## Disclaimer（免責聲明）
 本文件僅為一般工程參考，不能取代你的硬體文件、datasheet 或安全程序 — 請務必依你的板子與實驗室環境遵循那些文件。
 
-## 付費章節撰寫中
-付費章節撰寫中：第 2 章 Kernel Panic 定位、第 3 章 DTS 除錯、第 4 章網路分層驗證，並附完整案例研究與離線 PDF。預計 US$9 early access，v1.x 更新免費。Gumroad 連結即將推出。
+## 付費章節 — US$9 early access
+第 3 章 DTS deep-dive 已推出；第 2 章 Kernel Panic 定位與第 4 章網路分層驗證即將推出。附完整案例研究與離線 PDF，v1.x 更新免費。
+
+在 Gumroad 以 US$9 取得 early access：[https://ian22.gumroad.com/l/lkoktk](https://ian22.gumroad.com/l/lkoktk)
