@@ -2,7 +2,7 @@
 
 [English](README.md) | [繁體中文](README_zh.md)
 
-Open-source Field Guide & Diagnostic Checklists for embedded Linux bring-up and diagnostics, distilled from 25 years embedded Linux/firmware/BSP experience. Based in Melbourne, Australia.
+Field guide & diagnostic checklists for embedded Linux bring-up and diagnostics, distilled from 25 years of embedded Linux/firmware/BSP experience. Based in Melbourne, Australia.
 
 ## Free Sample Chapter — Board Won't Boot and the Log Just Stops
 Four-stage localization: 1) BootROM/SPL (no log: power/clock/reset/boot pins; DDR init happens at the SPL stage, so a DDR problem often shows up here, before U-Boot proper) 2) U-Boot (banner then stop: image loading, environment, bootargs) 3) Kernel early boot (Starting kernel then silence: DTS, console, decompression) 4) Kernel late/init (driver probe stuck, rootfs mount, init scripts).
@@ -20,6 +20,6 @@ Ian Chang — Senior Embedded Linux Engineer / Technical Lead, 25 years embedded
 This is a general engineering reference only. It is not a substitute for your hardware documentation, datasheets, or safety procedures — always follow those for your specific board and lab setup.
 
 ## Paid chapters — US$9 early access
-Ch3 DTS deep-dive available now; Ch2 Kernel Panic localization and Ch4 Network layered verification coming. Complete case studies and offline PDF included, with v1.x updates free.
+Available now: Ch3 DTS deep-dive. Coming in v1.x updates (free for early-access buyers): Ch2 Kernel Panic localization and Ch4 Network layered verification.
 
 Get early access for US$9 on Gumroad: [https://ian22.gumroad.com/l/lkoktk](https://ian22.gumroad.com/l/lkoktk)
