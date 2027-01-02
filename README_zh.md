@@ -21,4 +21,4 @@ Ian Chang — 資深 Embedded Linux 工程師／技術主管，25 年 Embedded L
 
 ## Early access
 
-目前已推出：第 3 章 DTS deep-dive。v1.x 更新將加入：第 2 章 Kernel Panic 定位、第 4 章網路分層驗證。
+現已推出：Ch2 Kernel Panic 定位、Ch3 DTS 深入解析與 Ch4 Network 分層驗證。
