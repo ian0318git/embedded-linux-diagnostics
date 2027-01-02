@@ -21,4 +21,4 @@ This is a general engineering reference only. It is not a substitute for your ha
 
 ## Early access
 
-Available now: Ch3 DTS deep-dive. Coming in v1.x updates: Ch2 Kernel Panic localization and Ch4 Network layered verification.
+Available now: Ch2 Kernel Panic localization, Ch3 DTS deep-dive, and Ch4 Network layered verification.
